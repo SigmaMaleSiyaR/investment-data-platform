@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data and logs (generated, not source code)
+data/raw/*
+data/processed/*
+data/rejected/*
+logs/*
+
+# Keep the folder placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/rejected/.gitkeep
+!logs/.gitkeep
+
+# Secrets and editor files
+.env
+.vscode/
